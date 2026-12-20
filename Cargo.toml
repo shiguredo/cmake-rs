@@ -1,6 +1,6 @@
 [package]
 name = "shiguredo_cmake"
-version = "4.5.1"
+version = "4.5.2"
 edition = "2024"
 rust-version = "1.93"
 description = "Download and cache prebuilt CMake binaries from official GitHub releases"
@@ -11,14 +11,14 @@ license = "Apache-2.0"
 include = ["/build.rs", "/src/**", "LICENSE", "README.md"]
 
 [package.metadata.external-dependencies.cmake]
-version = "4.5.1"
+version = "4.5.2"
 
 [package.metadata.external-dependencies.cmake.sha256]
-macos-universal = "e1fb288543e4eb2a410e385ecebc64323bda51f0205782f2b094ccd5d572ca2d"
-linux-x86_64 = "83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d"
-linux-aarch64 = "3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536"
-windows-x86_64 = "bfe6eadb245dc8213e0d3feea316b520cb2aae92f5667ffd76059ba6b05c430c"
-windows-arm64 = "6782f11382941bb85c406eb3bd32a702222d8956535ae9cec5ee77395be2cc78"
+macos-universal = "55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778"
+linux-x86_64 = "0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a"
+linux-aarch64 = "293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553"
+windows-x86_64 = "146cb18047db605762c0ac1297fc52236d6d03ac0b866a40bbd680534d96d01d"
+windows-arm64 = "696fd67ef8458fa2884e2f04062045d042be4cd6eff7340bb1103dda5cdeca81"
 
 [[bin]]
 name = "cmake"
